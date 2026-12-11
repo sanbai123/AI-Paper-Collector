@@ -1,7 +1,7 @@
 name: update_cache
 
 env:
-  PYTHON_VERSION: "3.8" # set this to the Python version to use
+  PYTHON_VERSION: "3.11" # set this to the Python version to use
   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
 on:
